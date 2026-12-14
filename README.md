@@ -1,16 +1,14 @@
-# flutter_application_1
+# Calculadora de Soma (Flutter)
 
-A new Flutter project.
+Exercício de aula em Flutter: uma tela com dois campos numéricos e um botão que mostra a soma. Este repositório é um fork do exercício original, usado para estudo.
 
-## Getting Started
+> 🇺🇸 **English:** Flutter class exercise: two number fields and a button that shows their sum.
 
-This project is a starting point for a Flutter application.
+## Como rodar
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+O código fica em `lib/main.dart`.
